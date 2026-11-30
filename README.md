@@ -68,3 +68,6 @@ All scripts run from `src/` and use relative paths; seeds are fixed. The reposit
 `cd src && python make_assets.py && python make_assets2.py && python make_report.py`.
 
 The slide deck was generated with `slides/build.js` (pptxgenjs; it relies on the `apply_theme.js` helper of the PowerPoint skill it was built with, so treat it as reference). `python slides/export_numbers.py` regenerates `slides/numbers.json` from the result CSVs.
+## Contributions
+- **Sreyan Parida:** Phases 1-2 (watermarked dataset, features, detectors, PCA), defence experiments (ensemble, transfer, adversarial training, sensitivity, K-means check), project report.
+- **Pritish Nayak:** Phases 3-5 (edit actions, quality metric, bandit and MDP attackers), main 10-detector study and figures, live demo, slide deck.
